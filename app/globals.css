@@ -1,26 +1,116 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /*--background: #ffffff;*/
+  /*--foreground: #171717;*/
+/*  this is from the course*/
+  --white: #f9faff;
+  --platinum: #e3e4e8;
+  --windsurfing:#32779b;
+  --maria: #5a91c7;
+  --gray: #9a9a9a;
+  --onyx: #3c3d44;
+  --charcoal: #343c47;
+  --corners: 24px 0;
+  --base-font-size: 1rem;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+/*@theme inline {*/
+/*  --color-background: var(--background);*/
+/*  --color-foreground: var(--foreground);*/
+/*  --font-sans: var(--font-geist-sans);*/
+/*  --font-mono: var(--font-geist-mono);*/
+/*}*/
 
-@media (prefers-color-scheme: light) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
+/*@media (prefers-color-scheme: light) {*/
+/*  :root {*/
+/*    --background: #0a0a0a;*/
+/*    --foreground: #ededed;*/
+/*  }*/
+/*}*/
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  /*background: var(--background);*/
+  /*color: var(--foreground);*/
+  /*font-family: Arial, Helvetica, sans-serif;*/
+  font-size: var(--base-font-size);
+  font-family: var(--font-inter), serif;
+  background-color: var(--platinum);
+  color: var(--onyx);
+}
+
+h1 {
+  font-size: calc(var(--base-font-size) * 2.9);
+}
+
+h2 {
+  font-size: var(--base-font-size);
+  text-transform: uppercase;
+  color: var(--windsurfing);
+  letter-spacing: 0.25em;
+  font-weight: bold;
+}
+
+p {
+  line-height: 1.5;
+}
+a {
+  color: var(--windsurfing);
+  text-decoration: underline;
+  text-decoration-color: var(--windsurfing);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: var(--maria);
+}
+
+img {
+  max-width: 100%;
+  border-radius: var(--corners);
+}
+
+.icons {
+  display: flex;
+  flex-flow: row wrap;
+  gap: 2rem;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+
+ul svg {
+  width: 36px;
+  height: 36px;
+}
+
+.wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.social {
+  fill: var(--windsurfing);
+}
+
+.social:hover {
+  fill: var(--maria);
+}
+
+.main-article {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 4rem;
+  text-align: center;
+}
+
+.main-article img {
+  margin: 0 auto;
+  object-fit: cover;
+  object-position: top;
+  height: 175px;
+  width: 300px;
+  overflow: hidden;
 }
